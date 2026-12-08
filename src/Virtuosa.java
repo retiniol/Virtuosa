@@ -166,4 +166,7 @@ public class Virtuosa
             return (frames + 0.0) / format.getFrameRate();
         } catch (UnsupportedAudioFileException | IOException e) {
             e.printStackTrace();
- 
+            return -1;
+        }
+    }
+}
